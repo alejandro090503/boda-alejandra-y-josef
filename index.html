@@ -1426,6 +1426,17 @@ h2{margin-top:-.22em}
 .hero-name{display:flex!important;flex-direction:column;align-items:center;text-align:center}
 .hero-name .hero-name-p,.hero-name .hero-name-l{display:block;text-align:center}
 .hero-name .hero-and{display:block!important;margin:2px 0!important}
+/* ===== ajuste cliente 1-dic: eyebrow en un renglón + programa simple ===== */
+.familia .eyebrow{white-space:nowrap!important;letter-spacing:.16em!important;font-size:12px!important}
+.familia .eyebrow::before,.familia .eyebrow::after{width:20px!important;flex:none}
+#siti .itin-line,#siti .itin-icon-wrap{display:none!important}
+#siti .itin-wrap{max-width:420px;padding:0 20px 24px}
+#siti .itin-item{display:block!important;margin:0!important;padding:13px 0!important;border-bottom:1px solid rgba(201,160,68,.28)}
+#siti .itin-item:last-child{border-bottom:0}
+#siti .itin-text,#siti .itin-text--left,#siti .itin-text--right{width:100%!important;text-align:center!important;margin:0!important;padding:0!important;float:none!important;display:block!important}
+#siti .itin-time{white-space:nowrap!important;font-size:19px!important;letter-spacing:.1em!important}
+#siti .itin-ev{font-size:11px!important;letter-spacing:.14em!important;margin-top:3px}
+#siti .itin-sub{font-size:14px!important}
 </style>
 </head>
 <body>
@@ -1591,6 +1602,8 @@ h2{margin-top:-.22em}
         <p class="hs-text" data-en="Because 17 is the two of us. Alejandra was born on March 1 and Josef on May 7. Together we make 17, which is why we chose July 17, 2027 to join our lives forever.">Porque el 17 somos los dos. Alejandra nació el 1 de marzo y Josef el 7 de mayo. Juntos formamos el 17, y por eso elegimos el 17 de julio de 2027 para unir nuestras vidas para siempre.</p>
       </div>
 
+      <figure class="hs-photo hs-tilt-l"><img src="hist-propuesta.webp" alt="Mostrando el anillo" decoding="async"><figcaption data-en="She said yes">Dijo que sí</figcaption></figure>
+
       <h3 class="hs-h3" data-en="What makes us “us”">Lo que nos hace “nosotros”</h3>
       <div class="hs-list">
         <div class="hs-item" data-en="<b>Our four-legged family</b><span>We love animals, especially dogs. Our pride and joy is Atenea, a Dalmatian who has been with us on this adventure.</span>"><b>Nuestra familia de cuatro patas</b><span>Amamos a los animales, sobre todo a los perros. Nuestra consentida es Atenea, una dálmata que ha estado con nosotros en esta aventura.</span></div>
@@ -1604,7 +1617,6 @@ h2{margin-top:-.22em}
 
       <h3 class="hs-h3" data-en="The Proposal">La propuesta</h3>
       <p class="hs-text" data-en="In Savannah, Georgia, in the main square of the historic district, Josef got down on one knee and asked Alejandra the big question. With her heart racing, she said yes.">En Savannah, Georgia, en la plaza principal del centro histórico, Josef se arrodilló frente a Alejandra y le hizo la gran pregunta. Ella, con el corazón a mil, dijo que sí.</p>
-      <figure class="hs-photo hs-tilt-l"><img src="hist-propuesta.webp" alt="Mostrando el anillo" decoding="async"><figcaption data-en="She said yes">Dijo que sí</figcaption></figure>
 
       <h3 class="hs-h3" data-en="A New Chapter">Una nueva etapa</h3>
       <p class="hs-text" data-en="Alejandra studied Finance, and Josef proudly serves in the United States Space Force. After the wedding, we’ll begin our married life in Colorado Springs, with Atenea, plenty of excitement, and a map full of new adventures.">Alejandra estudió Finanzas, y Josef sirve con orgullo en la Fuerza Espacial de los Estados Unidos. Después de la boda comenzaremos nuestra vida de casados en Colorado Springs, con Atenea, muchas ganas y un mapa lleno de nuevas aventuras.</p>
@@ -1665,7 +1677,7 @@ h2{margin-top:-.22em}
         <div class="pd-viewport"><div class="pd-track" id="pdTrack">
           <div class="pd-slide"><div class="pd-icon"><svg viewBox="0 0 64 64"><rect x="22" y="28" width="8" height="24" rx="1.5"/><rect x="34" y="28" width="8" height="24" rx="1.5"/><line x1="26" y1="28" x2="26" y2="22"/><line x1="38" y1="28" x2="38" y2="22"/><path d="M26 22c-2.2-2.2-2.2-4.5 0-6.8 2.2 2.3 2.2 4.6 0 6.8Z"/><path d="M38 22c-2.2-2.2-2.2-4.5 0-6.8 2.2 2.3 2.2 4.6 0 6.8Z"/><line x1="17" y1="52" x2="47" y2="52"/></svg></div><div class="pd-rol" data-en="Candles">Velación</div><p class="pd-names">Elvira González<br>y Sergio Torres</p></div>
           <div class="pd-slide"><div class="pd-icon"><svg viewBox="0 0 64 64"><circle cx="25" cy="29" r="12"/><circle cx="39" cy="38" r="12"/><line x1="25" y1="25" x2="25" y2="33"/><line x1="21" y1="29" x2="29" y2="29"/></svg></div><div class="pd-rol" data-en="Coins (Arras)">Arras</div><p class="pd-names">Antonieta Arvizu<br>y Manuel Palma</p></div>
-          <div class="pd-slide"><div class="pd-icon"><svg viewBox="0 0 64 64"><circle cx="26" cy="34" r="13"/><circle cx="40" cy="34" r="13"/></svg></div><div class="pd-rol" data-en="Rings">Anillos</div><p class="pd-names">Rosa Limo<br>y Guillermo Gómez</p></div>
+          <div class="pd-slide"><div class="pd-icon"><svg viewBox="0 0 64 64"><circle cx="26" cy="34" r="13"/><circle cx="40" cy="34" r="13"/></svg></div><div class="pd-rol" data-en="Rings">Anillos</div><p class="pd-names">Rosa Limón<br>y Guillermo Gómez</p></div>
           <div class="pd-slide"><div class="pd-icon"><svg viewBox="0 0 64 64"><path d="M44 24c-6.6 0-10 8-12 8s-5.4-8-12-8a8 8 0 000 16c6.6 0 10-8 12-8s5.4 8 12 8a8 8 0 000-16Z"/></svg></div><div class="pd-rol" data-en="Lasso (Lazo)">Lazo</div><p class="pd-names">Dally Murcia<br>y Rodolfo Calvo</p></div>
           <div class="pd-slide"><div class="pd-icon"><svg viewBox="0 0 64 64"><path d="M32 56 L26 38M32 56 L38 38M32 56 L32 36"/><circle cx="26" cy="30" r="6.5"/><circle cx="38" cy="30" r="6.5"/><circle cx="32" cy="22" r="6.5"/><path d="M23 52 Q32 47 41 52"/></svg></div><div class="pd-rol" data-en="Bridesmaids">Damas de honor</div><p class="pd-names">Alejandra Torres Castillo<br>Renata Palma Arvizu<br>Sara Sehhizadeh<br>Sophia Gómez</p></div>
           <div class="pd-slide"><div class="pd-icon"><svg viewBox="0 0 64 64"><path d="M32 30 L16 21 L16 39 Z"/><path d="M32 30 L48 21 L48 39 Z"/><rect x="28.5" y="26.5" width="7" height="7" rx="1.5"/></svg></div><div class="pd-rol">Best Man</div><p class="pd-names">Casey Hampson</p></div>
@@ -1776,6 +1788,39 @@ h2{margin-top:-.22em}
 
   <div class="seam" style="--from:var(--bg);--to:var(--surface)" aria-hidden="true"></div>
 
+  <section class="has-flor section-bg dress">
+    <div class="ink-bg" aria-hidden="true"><i style="background-image:url(ink/ink-footer.webp)"></i></div>
+    
+    <div class="container">
+      <div class="eyebrow" data-en="Dress code">Código de vestimenta</div>
+      <h2 data-en="Dress <em>code</em>">Formal <em>&amp; Dinámico</em></h2>
+
+      <div class="dress-block">
+        <div class="dress-figs">
+          <figure class="dress-fig"><img src="caballero.png" alt="Caballero" loading="lazy" decoding="async"><figcaption data-en="Gentlemen">Caballeros</figcaption></figure>
+          <figure class="dress-fig"><img src="dama.png" alt="Dama" loading="lazy" decoding="async"><figcaption data-en="Ladies">Damas</figcaption></figure>
+        </div>
+        <div class="dress-card">
+          <h3 class="dress-card-title" data-en="A day with three moments">Un día con tres momentos</h3>
+          <p data-en="<strong>Ceremony</strong> · Formal."><strong>Ceremonia</strong> · Formal.</p>
+          <p data-en="<strong>Reception</strong> · Ladies: cocktail or tea-length dress. Gentlemen: guayabera with dress pants."><strong>Recepción</strong> · Mujeres: vestido de cóctel o Chanel (a media pierna). Hombres: guayabera con pantalón de vestir.</p>
+          <p data-en="<strong>Moonlight party in Xochimilco</strong> · We suggest jeans and sneakers so you can be comfortable."><strong>Lunada en Xochimilco</strong> · Te sugerimos jeans y tenis para estar cómodo.</p>
+          <div class="dress-avoid">
+            <p style="font-family:var(--italiana);font-size:14px;letter-spacing:.05em;color:var(--ink-soft);margin:0 0 10px;text-transform:none" data-en="Please avoid">Por favor evita</p>
+            <div class="sw-row" id="sw-avoid">
+              <span class="sw"><i style="background:#ffffff"></i><b data-en="White">Blanco</b></span>
+              <span class="sw"><i style="background:#faf9f9"></i><b data-en="Ivory">Hueso</b></span>
+              <span class="sw"><i style="background:#f50505"></i><b data-en="Red">Rojo</b></span>
+            </div>
+            <p style="font-family:var(--italiana);font-size:13px;letter-spacing:.04em;color:var(--ink-soft);margin:8px 0 0;text-transform:none" data-en="White is reserved for the bride.">El blanco es exclusivo de la novia.</p>
+          </div>
+          
+        </div>
+      </div>
+
+    </div>
+  </section>
+
   <!-- HOSPEDAJE -->
   <section class="section-surface hospedaje">
     <div class="ftop" aria-hidden="true"><i class="ftop-back"></i><i class="ftop-front"></i></div>
@@ -1790,7 +1835,7 @@ h2{margin-top:-.22em}
           <div class="hotel-loc">Campos Elíseos 218, Polanco</div>
           <div class="hotel-btns"><a class="hotel-btn hotel-btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Presidente%20InterContinental%20Mexico%20City%20Campos%20Eliseos%20218" target="_blank" rel="noopener"><span data-en="View on Google Maps">Ver en Google Maps</span></a></div>
         </div>
-        <div class="hotel-card"><div class="hotel-img hotel-img--none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 20V8l9-5 9 5v12"/><path d="M9 20v-6h6v6"/></svg></div>
+        <div class="hotel-card"><div class="hotel-img"><img src="hoteles/jw.webp" alt="JW Marriott Polanco" loading="lazy" decoding="async"></div>
           <div class="hotel-name">JW Marriott Polanco</div>
           <div class="hotel-loc">Andrés Bello 29, Polanco</div>
           <div class="hotel-btns"><a class="hotel-btn hotel-btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=JW%20Marriott%20Mexico%20City%20Polanco%20Andres%20Bello%2029" target="_blank" rel="noopener"><span data-en="View on Google Maps">Ver en Google Maps</span></a></div>
@@ -1856,38 +1901,7 @@ h2{margin-top:-.22em}
   </section>
 
   <!-- DRESS CODE -->
-  <section class="has-flor section-bg dress">
-    <div class="ink-bg" aria-hidden="true"><i style="background-image:url(ink/ink-footer.webp)"></i></div>
-    
-    <div class="container">
-      <div class="eyebrow" data-en="Dress code">Código de vestimenta</div>
-      <h2 data-en="Dress <em>code</em>">Formal <em>&amp; Dinámico</em></h2>
 
-      <div class="dress-block">
-        <div class="dress-figs">
-          <figure class="dress-fig"><img src="caballero.png" alt="Caballero" loading="lazy" decoding="async"><figcaption data-en="Gentlemen">Caballeros</figcaption></figure>
-          <figure class="dress-fig"><img src="dama.png" alt="Dama" loading="lazy" decoding="async"><figcaption data-en="Ladies">Damas</figcaption></figure>
-        </div>
-        <div class="dress-card">
-          <h3 class="dress-card-title" data-en="A day with three moments">Un día con tres momentos</h3>
-          <p data-en="<strong>Ceremony</strong> · Formal."><strong>Ceremonia</strong> · Formal.</p>
-          <p data-en="<strong>Reception</strong> · Ladies: cocktail or tea-length dress. Gentlemen: guayabera with dress pants."><strong>Recepción</strong> · Mujeres: vestido de cóctel o Chanel (a media pierna). Hombres: guayabera con pantalón de vestir.</p>
-          <p data-en="<strong>Moonlight party in Xochimilco</strong> · We suggest jeans and sneakers so you can be comfortable."><strong>Lunada en Xochimilco</strong> · Te sugerimos jeans y tenis para estar cómodo.</p>
-          <div class="dress-avoid">
-            <p style="font-family:var(--italiana);font-size:14px;letter-spacing:.05em;color:var(--ink-soft);margin:0 0 10px;text-transform:none" data-en="Please avoid">Por favor evita</p>
-            <div class="sw-row" id="sw-avoid">
-              <span class="sw"><i style="background:#ffffff"></i><b data-en="White">Blanco</b></span>
-              <span class="sw"><i style="background:#faf9f9"></i><b data-en="Ivory">Hueso</b></span>
-              <span class="sw"><i style="background:#f50505"></i><b data-en="Red">Rojo</b></span>
-            </div>
-            <p style="font-family:var(--italiana);font-size:13px;letter-spacing:.04em;color:var(--ink-soft);margin:8px 0 0;text-transform:none" data-en="White is reserved for the bride.">El blanco es exclusivo de la novia.</p>
-          </div>
-          
-        </div>
-      </div>
-
-    </div>
-  </section>
 
   <div class="seam" style="--from:var(--bg);--to:var(--surface)" aria-hidden="true"></div>
 
@@ -1909,7 +1923,6 @@ h2{margin-top:-.22em}
         <div class="wheel-card"><img src="c07.webp" alt="Alejandra y Josef"><div class="wheel-refl" aria-hidden="true"><img src="c07.webp" alt=""></div></div>
         <div class="wheel-card"><img src="c08.webp" alt="Alejandra y Josef"><div class="wheel-refl" aria-hidden="true"><img src="c08.webp" alt=""></div></div>
         <div class="wheel-card"><img src="c09.webp" alt="Alejandra y Josef"><div class="wheel-refl" aria-hidden="true"><img src="c09.webp" alt=""></div></div>
-        <div class="wheel-card"><img src="c10.webp" alt="Alejandra y Josef"><div class="wheel-refl" aria-hidden="true"><img src="c10.webp" alt=""></div></div>
         <div class="wheel-card"><img src="c11.webp" alt="Alejandra y Josef"><div class="wheel-refl" aria-hidden="true"><img src="c11.webp" alt=""></div></div>
         <div class="wheel-card"><img src="c12.webp" alt="Alejandra y Josef"><div class="wheel-refl" aria-hidden="true"><img src="c12.webp" alt=""></div></div>
         <div class="wheel-card"><img src="c13.webp" alt="Alejandra y Josef"><div class="wheel-refl" aria-hidden="true"><img src="c13.webp" alt=""></div></div>
@@ -1973,8 +1986,8 @@ h2{margin-top:-.22em}
       <h2 data-en="Our <em>album</em>">Nuestro <em>álbum</em></h2>
       <div class="album-wrap">
         <p class="album-text" data-en="After the wedding, upload your photos and videos to our shared album. It will be our collective memory of this special night.">Después de la boda, sube tus fotos y videos a nuestro álbum compartido. Será nuestro recuerdo colectivo de esta noche tan especial.</p>
-        <div class="album-qr"><img src="album-qr.png" alt="Código QR del álbum compartido" loading="lazy" decoding="async"></div>
-        <a class="album-btn" aria-disabled="true" href="#" data-en="Link coming soon">Enlace por confirmar</a>
+        <div class="album-qr"><img src="album-qr.png?v=3" alt="Código QR del álbum compartido" loading="lazy" decoding="async"></div>
+        <a class="album-btn" href="https://panel-invitados.vercel.app/subir/boda-alejandra-y-josef" target="_blank" rel="noopener" data-en="Upload my photos">Subir mis fotos</a>
       </div>
     </div>
   </section>
