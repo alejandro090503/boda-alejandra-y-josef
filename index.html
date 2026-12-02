@@ -1427,6 +1427,7 @@ h2{margin-top:-.22em}
 .hero-name .hero-name-p,.hero-name .hero-name-l{display:block;text-align:center}
 .hero-name .hero-and{display:block!important;margin:2px 0!important}
 /* ===== ajuste cliente 1-dic: eyebrow en un renglón + programa simple ===== */
+.verse-text,.verse-text .word,.verse-ref,.verse-quote,.verse-ornament{opacity:1!important;transform:none!important;visibility:visible!important}
 .dress .eyebrow,#siti .eyebrow,.familia .eyebrow{white-space:nowrap!important;letter-spacing:.16em!important;font-size:12px!important}
 .dress .eyebrow::before,.dress .eyebrow::after,.familia .eyebrow::before,.familia .eyebrow::after{width:20px!important;flex:none}
 #siti .itin-line,#siti .itin-icon-wrap{display:none!important}
@@ -2564,7 +2565,7 @@ if(document.querySelector('.verse-text')){
   const verseWords = splitToWords(document.querySelector('.verse-text'));
   gsap.fromTo('.verse-ornament',{opacity:0,y:30,scale:.9},{opacity:1,y:0,scale:1,duration:1.2,ease:'power3.out',scrollTrigger:{trigger:'.verse-wrap',start:'top 80%'}});
   gsap.fromTo('.verse-quote',{opacity:0,scale:.5,rotate:-10},{opacity:.8,scale:1,rotate:0,duration:1.3,ease:'back.out(1.4)',scrollTrigger:{trigger:'.verse-wrap',start:'top 80%'}});
-  gsap.fromTo(verseWords,{opacity:0,y:24},{opacity:1,y:0,duration:.9,stagger:.05,ease:'power3.out',scrollTrigger:{trigger:'.verse-text',start:'top 82%'}});
+  if(false)gsap.fromTo(verseWords,{opacity:0,y:24},{opacity:1,y:0,duration:.9,stagger:.05,ease:'power3.out',scrollTrigger:{trigger:'.verse-text',start:'top 82%'}});
   gsap.fromTo('.verse-ref',{opacity:0,y:10},{opacity:1,y:0,duration:.8,scrollTrigger:{trigger:'.verse-ref',start:'top 88%'}});
   gsap.fromTo('.verse-sig',{opacity:0,y:20,scaleX:.6},{opacity:1,y:0,scaleX:1,duration:1.2,ease:'power3.out',scrollTrigger:{trigger:'.verse-sig',start:'top 88%'}});
 }
