@@ -1422,6 +1422,10 @@ h2{margin-top:-.22em}
 .lunada-msg{font-family:var(--display);font-weight:700;font-size:16px;color:#8C1149;margin:0;text-align:center}
 .acct{margin-top:18px}
 .acct p{text-align:left;max-width:360px;margin:0 auto 12px}
+
+.hero-name{display:flex!important;flex-direction:column;align-items:center;text-align:center}
+.hero-name .hero-name-p,.hero-name .hero-name-l{display:block;text-align:center}
+.hero-name .hero-and{display:block!important;margin:2px 0!important}
 </style>
 </head>
 <body>
@@ -1578,8 +1582,7 @@ h2{margin-top:-.22em}
       <div class="eyebrow">Alejandra &amp; Josef</div>
       <h2 data-en="Our <em>story</em>">Nuestra <em>historia</em></h2>
       <p class="hs-text" data-en="Our story began before we were even born: our moms were pregnant with us at the same time. Life then took us down different paths, until we found each other again at 15, when Josef was one of the chambelanes at Alejandra’s quinceañera. That dance was the beginning of everything.">Nuestra historia empezó antes de que naciéramos: nuestras mamás estaban embarazadas de nosotros al mismo tiempo. La vida después nos llevó por caminos distintos, hasta que a los 15 años volvimos a encontrarnos cuando Josef fue uno de los chambelanes en los XV años de Alejandra. Ese baile fue el comienzo de todo.</p>
-      <figure class="hs-photo hs-tilt-r"><img src="hist-novios.webp" alt="Alejandra y Josef junto a la chimenea" loading="lazy" decoding="async"><figcaption data-en="Alejandra &amp; Josef">Alejandra &amp; Josef</figcaption></figure>
-      <figure class="hs-photo hs-tilt-l"><img src="hist-mamas.webp" alt="Nuestras mamás embarazadas juntas" loading="lazy" decoding="async"><figcaption data-en="Our moms, pregnant together">Nuestras mamás, embarazadas juntas</figcaption></figure>
+      <figure class="hs-photo hs-tilt-r"><img src="hist-novios.webp" alt="Alejandra y Josef junto a la chimenea" decoding="async"><figcaption data-en="Alejandra &amp; Josef">Alejandra &amp; Josef</figcaption></figure>
       <p class="hs-text" data-en="Over time, friendship turned into love, and seven years ago we started dating. Since then, we’ve learned that life’s best moments are the ones we share as a team.">Con el tiempo, la amistad se convirtió en amor, y hace siete años empezamos nuestro noviazgo. Desde entonces hemos aprendido que lo mejor de la vida se disfruta en equipo.</p>
 
       <div class="hs-17">
@@ -1597,15 +1600,16 @@ h2{margin-top:-.22em}
         <div class="hs-item" data-en="<b>Pirates of the Caribbean</b><span>We’re fans of the movies, and our life together has been quite an adventure too.</span>"><b>Piratas del Caribe</b><span>Somos fans de la saga, y nuestra vida juntos también ha sido una gran aventura.</span></div>
         <div class="hs-item" data-en="<b>Music</b><span>From Bad Bunny to ’80s rock, our playlist has a little of everything.</span>"><b>La música</b><span>De Bad Bunny al rock de los 80, nuestra lista de canciones tiene de todo.</span></div>
       </div>
-      <figure class="hs-photo hs-tilt-r"><img src="hist-atenea.webp" alt="Alejandra y Josef con Atenea" loading="lazy" decoding="async"><figcaption data-en="With Atenea">Con Atenea</figcaption></figure>
+      <figure class="hs-photo hs-tilt-r"><img src="hist-atenea.webp" alt="Alejandra y Josef con Atenea" decoding="async"><figcaption data-en="With Atenea">Con Atenea</figcaption></figure>
 
       <h3 class="hs-h3" data-en="The Proposal">La propuesta</h3>
       <p class="hs-text" data-en="In Savannah, Georgia, in the main square of the historic district, Josef got down on one knee and asked Alejandra the big question. With her heart racing, she said yes.">En Savannah, Georgia, en la plaza principal del centro histórico, Josef se arrodilló frente a Alejandra y le hizo la gran pregunta. Ella, con el corazón a mil, dijo que sí.</p>
-      <figure class="hs-photo hs-tilt-l"><img src="hist-propuesta.webp" alt="Mostrando el anillo" loading="lazy" decoding="async"><figcaption data-en="She said yes">Dijo que sí</figcaption></figure>
+      <figure class="hs-photo hs-tilt-l"><img src="hist-propuesta.webp" alt="Mostrando el anillo" decoding="async"><figcaption data-en="She said yes">Dijo que sí</figcaption></figure>
 
       <h3 class="hs-h3" data-en="A New Chapter">Una nueva etapa</h3>
       <p class="hs-text" data-en="Alejandra studied Finance, and Josef proudly serves in the United States Space Force. After the wedding, we’ll begin our married life in Colorado Springs, with Atenea, plenty of excitement, and a map full of new adventures.">Alejandra estudió Finanzas, y Josef sirve con orgullo en la Fuerza Espacial de los Estados Unidos. Después de la boda comenzaremos nuestra vida de casados en Colorado Springs, con Atenea, muchas ganas y un mapa lleno de nuevas aventuras.</p>
       <p class="hs-text hs-close" data-en="Thank you for being part of our story. We can’t wait to celebrate the start of this new chapter with you.">Gracias por ser parte de nuestra historia. Nos encantará celebrar contigo el inicio de este nuevo capítulo.</p>
+      <figure class="hs-photo hs-tilt-l"><img src="hist-mamas.webp" alt="Nuestras mamás embarazadas juntas" decoding="async"><figcaption data-en="Our moms, pregnant together">Nuestras mamás, embarazadas juntas</figcaption></figure>
       <p class="hs-sign">Alejandra &amp; Josef</p>
       <p class="hs-tag">#AlejandraYJosef2027</p>
     </div>
@@ -1621,7 +1625,7 @@ h2{margin-top:-.22em}
         <a class="pill-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Boda%20Alejandra%20%26%20Josef&amp;dates=20270717T123000/20270718T020000&amp;ctz=America/Mexico_City&amp;location=Parroquia%20Nuestra%20Se%C3%B1ora%20de%20Covadonga%2C%20Paseo%20de%20las%20Palmas%20406%2C%20Lomas%20de%20Chapultepec&amp;details=%23AlejandraYJosef2027" target="_blank" rel="noopener"><span data-en="Add to my calendar">Agregar a mi calendario</span></a>
         <a class="pill-btn pill-btn--ghost" href="boda-alejandra-y-josef.ics" download><span data-en="Apple / Outlook (.ics)">Apple / Outlook (.ics)</span></a>
       </div>
-      <div class="soft-photo"><img src="foto1.webp" alt="Alejandra y Josef" loading="lazy" decoding="async"></div>
+      <div class="soft-photo"><img src="foto1.webp" alt="Alejandra y Josef" decoding="async"></div>
     </div>
   </section>
 
